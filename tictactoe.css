@@ -1,0 +1,29 @@
+main{
+    text-align:center;
+    border: 2px solid rgb(101, 134, 161);
+    border-radius: 2%;
+    margin: 30%;
+    font-family: Arial, Helvetica, sans-serif;
+    color: rgb(57, 75, 136);
+}
+
+.tabla{
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr;
+}
+
+.mezo{
+    border: 2px solid rgb(101, 134, 161);
+    padding: 50px;
+    margin: 20%;
+    border-radius: 10%;
+}
+
+.uj{
+    background-color: rgb(57, 75, 136);
+    border: 1px solid rgb(57, 75, 136);
+    padding: 10px;
+    color: white;
+    margin: 50px;
+    border-radius: 10%;
+}
