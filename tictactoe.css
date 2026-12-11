@@ -10,13 +10,15 @@ main{
 .tabla{
     display: grid;
     grid-template-columns: 1fr 1fr 1fr;
+    margin: 0 40px;
+    gap: 3%;
 }
 
 .mezo{
     border: 2px solid rgb(101, 134, 161);
-    padding: 50px;
-    margin: 20%;
-    border-radius: 10%;
+    padding: 70px;
+    margin: 0;
+    border-radius: 5%;
 }
 
 .uj{
@@ -26,4 +28,5 @@ main{
     color: white;
     margin: 50px;
     border-radius: 10%;
+    height: 1%;
 }
