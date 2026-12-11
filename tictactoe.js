@@ -60,7 +60,7 @@ for (let i = 0; i < mezok.length; i++) {
             jatekos = "X";
         }
 
-        allapot.textContent = " A" + jatekos + " játékos következik!";
+        allapot.textContent = " A " + jatekos + " játékos következik!";
     });
 }
 
